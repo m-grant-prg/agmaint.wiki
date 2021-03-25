@@ -15,3 +15,8 @@ For the 'apt-get upgrade' command to have an up to date impact, agmaint should
 be run soon after an 'apt-get update' has been performed.
 
 agmaint must be run with root privileges.
+
+Blog
+----
+Occasionally useful blogs about my projects and development and packaging environments can be found at:
+https://swbitsnpieces.blogspot.com/
