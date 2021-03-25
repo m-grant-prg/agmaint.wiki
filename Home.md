@@ -19,4 +19,4 @@ agmaint must be run with root privileges.
 Blog
 ----
 Occasionally useful blogs about my projects and development and packaging environments can be found at:
-https://swbitsnpieces.blogspot.com/
+https://swbitsnpieces.blogspot.com
