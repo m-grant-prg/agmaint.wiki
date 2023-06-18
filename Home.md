@@ -19,4 +19,4 @@ agmaint must be run with root privileges.
 Blog
 ----
 Occasionally useful blogs about my projects and development and packaging environments can be found at:
-[https://techmiscellany.tech.blog/](https://techmiscellany.tech.blog/)
+[https://techmiscellany.hashnode.dev/apt-system-maintenance-script](https://techmiscellany.hashnode.dev/apt-system-maintenance-script)
