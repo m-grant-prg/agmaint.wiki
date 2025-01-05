@@ -8,6 +8,7 @@ The script sequentially invokes:-
 
 	apt-get upgrade
 	apt-get autoclean
+	apt-get clean
 	apt-get check
 	apt-get autoremove
 
